@@ -16,7 +16,7 @@
     ],
     "require": {
         "hassankhan/config": "^3.0",
-        "symfony/yaml": "^5.2"
+        "symfony/yaml": "^5.2 || ^6.4 || ^7.0"
     },
     "require-dev": {
         "graham-campbell/testbench": "^3.3",
